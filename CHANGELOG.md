@@ -1,5 +1,13 @@
 # Changes
 
+## Documentation, 30 December 2026
+
+No change to the program, the characters, the films, the sound or the settings.
+
+- New: [QUICK_START.md](QUICK_START.md) for a first film without programming, and [docs/COMPLETE_USER_MANUAL.md](docs/COMPLETE_USER_MANUAL.md) after an inspection of the whole project: every module with its tested state, the production line, the library, measured speeds, troubleshooting, and ten weak points that were found and not repaired.
+- Index extended in `README.md` and `CLAUDE.md`.
+- Corrected in [docs/STATUS.md](docs/STATUS.md): it spoke of four rendered example films. Only "Good Morning, Farm!" was rendered completely.
+
 ## 1.2.0
 
 From a song to a film with one command. What of this has been seen working and what has not is listed in [docs/STATUS.md](docs/STATUS.md).

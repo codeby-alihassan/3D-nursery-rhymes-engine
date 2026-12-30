@@ -73,6 +73,8 @@ They are explained in [docs/PROJECT_RULES.md](docs/PROJECT_RULES.md).
 
 | Question | File |
 |---|---|
+| First film, for the owner | QUICK_START.md |
+| Everything in simple words, tested state of each module, carrying a film to a new session | docs/COMPLETE_USER_MANUAL.md |
 | How the modules fit together | docs/ARCHITECTURE.md |
 | Making a film | docs/PRODUCTION_GUIDE.md |
 | Adding a module, set, clip or check | docs/EXTENDING.md |

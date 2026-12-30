@@ -4,6 +4,8 @@ A reusable 3D production studio for children's music videos. It turns a song int
 
 Everything is driven by one editable file per film, the *show file*, and one command: `python -m studio`.
 
+**New here?** [QUICK_START.md](QUICK_START.md) leads you to a first film without programming. The [complete user manual](docs/COMPLETE_USER_MANUAL.md) explains every part, every command, the limits and what to do when something fails. The table below leads to the special manuals.
+
 | Part | What it does | Manual |
 |---|---|---|
 | Production | One command from the song to the checked film; continues after every stop | [PRODUCTION_GUIDE](docs/PRODUCTION_GUIDE.md#one-command) |
