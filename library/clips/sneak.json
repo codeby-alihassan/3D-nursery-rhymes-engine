@@ -1,0 +1,11 @@
+{
+ "about": "Creeping forward on the toes with little paws, one long step on every beat.",
+ "beats": 2,
+ "energy": 0.3,
+ "tags": "sneak creep quiet",
+ "based_on": "walk",
+ "mode": "add",
+ "keys": [
+  {"beat": 0, "lx": 0.08, "ly": 0.4, "lz": 0.84, "rx": 0.08, "ry": 0.4, "rz": 0.84, "lcurl": 0.12, "rcurl": 0.12, "lpalm": -0.5, "rpalm": -0.5, "flz": 0.045, "frz": 0.045, "flp": 0.38, "frp": 0.38, "hz": 0.02, "cx": 0.16, "nx": -0.05, "shrugl": 0.45, "shrugr": 0.45, "wide": 0.4, "browUp": 0.35}
+ ]
+}

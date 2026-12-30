@@ -1,0 +1,17 @@
+{
+ "about": "The signature step of the film: tip, tip, toe on beats 1, 2, 3 on the spot, then the finger to the lips on beat 4.",
+ "beats": 4,
+ "energy": 0.35,
+ "tags": "tip toe tiptoe quiet",
+ "based_on": "idle",
+ "keys": [
+  {"beat": 0, "hx": 0.05, "lean": 0.035, "flz": 0, "flp": 0.4, "frz": 0, "frp": 0.4, "hz": 0.0, "cx": 0.16, "nx": -0.05, "lx": 0.4, "ly": 0.55, "lz": 0.1, "rx": 0.4, "ry": 0.55, "rz": 0.1, "lcurl": 0.45, "rcurl": 0.45, "lpalm": -0.5, "rpalm": -0.5, "cl": 0, "rpoint": 0, "stretch": 0, "smile": 0.45, "wide": 0.4, "browUp": 0.55, "pucker": 0, "shrugl": 0.45, "shrugr": 0.45},
+  {"beat": 0.5, "hx": 0.055, "lean": 0.05, "frz": 0.17, "frp": 0.65, "flz": 0.02, "flp": 0.4, "hz": 0.02, "cx": 0.2, "nx": -0.08, "lx": 0.4, "ly": 0.55, "lz": 0.02, "rx": 0.4, "ry": 0.55, "rz": 0.2, "lcurl": 0.45, "rcurl": 0.45, "lpalm": -0.5, "rpalm": -0.5, "cl": 0, "rpoint": 0, "stretch": 0},
+  {"beat": 1, "hx": -0.05, "lean": -0.035, "flz": 0, "flp": 0.4, "frz": 0, "frp": 0.4, "hz": 0.0, "cx": 0.16, "nx": -0.05, "lx": 0.4, "ly": 0.55, "lz": 0.1, "rx": 0.4, "ry": 0.55, "rz": 0.1, "lcurl": 0.45, "rcurl": 0.45, "lpalm": -0.5, "rpalm": -0.5, "cl": 0, "rpoint": 0, "stretch": 0},
+  {"beat": 1.5, "hx": -0.055, "lean": -0.05, "flz": 0.17, "flp": 0.65, "frz": 0.02, "frp": 0.4, "hz": 0.02, "cx": 0.2, "nx": -0.08, "lx": 0.4, "ly": 0.55, "lz": 0.2, "rx": 0.4, "ry": 0.55, "rz": 0.02, "lcurl": 0.45, "rcurl": 0.45, "lpalm": -0.5, "rpalm": -0.5, "cl": 0, "rpoint": 0, "stretch": 0},
+  {"beat": 2, "hx": 0.05, "lean": 0.035, "flz": 0, "flp": 0.4, "frz": 0, "frp": 0.4, "hz": 0.0, "cx": 0.16, "nx": -0.05, "lx": 0.4, "ly": 0.55, "lz": 0.1, "rx": 0.4, "ry": 0.55, "rz": 0.1, "lcurl": 0.45, "rcurl": 0.45, "lpalm": -0.5, "rpalm": -0.5, "cl": 0, "rpoint": 0, "stretch": 0, "smile": 0.45, "wide": 0.4, "browUp": 0.55, "pucker": 0, "shrugl": 0.45, "shrugr": 0.45},
+  {"beat": 2.45, "hx": 0.02, "lean": 0, "frz": 0.06, "frp": 0.4, "flz": 0, "flp": 0.2, "hz": 0},
+  {"beat": 2.9, "hx": 0, "lean": 0, "flz": 0, "frz": 0, "flp": 0.0, "frp": 0.0, "hz": -0.01, "cl": 1, "rx": 0, "ry": 0.95, "rz": 0.32, "rpoint": 1, "rcurl": 0, "stretch": 1, "lx": 0, "ly": 0.5, "lz": -0.55, "lcurl": 0.9, "lpalm": 0, "rpalm": 0, "pucker": 0.4, "smile": 0.1, "wide": 0.6, "browUp": 0.9, "cx": 0.08, "nx": 0.06, "shrugl": 0.3, "shrugr": 0.3},
+  {"beat": 3.6, "hx": 0, "lean": 0, "flz": 0, "frz": 0, "flp": 0, "frp": 0, "hz": -0.01, "cl": 1, "rx": 0, "ry": 0.95, "rz": 0.32, "rpoint": 1, "rcurl": 0, "stretch": 1, "lx": 0, "ly": 0.5, "lz": -0.55, "lcurl": 0.9, "lpalm": 0, "rpalm": 0, "pucker": 0.4, "smile": 0.1, "wide": 0.6, "browUp": 0.9, "cx": 0.08, "nx": 0.06, "shrugl": 0.3, "shrugr": 0.3}
+ ]
+}

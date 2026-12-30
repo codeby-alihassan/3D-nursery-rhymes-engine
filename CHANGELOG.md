@@ -1,5 +1,13 @@
 # Changes
 
+## Ten new movements, December 2026
+
+No change to the program, the characters, the approved originals or older films.
+
+- Ten new movements in `library/clips/`: `tip_tip_toe`, `shh`, `sneak`, `sneeze`, `phew`, `stomp_hey`, `clap_hey`, `lie_asleep`, `lean_kiss`, `blow_kiss`.
+- They were measured in 3D and looked at in still pictures, not yet as moving video. The number of movements in the documents is corrected from 70 to 80.
+- Found and avoided, not repaired: with fully pursed lips (`pucker` above about .5) a hard edge shows around the mouth of the children. The new movements stay at .4 or below; the older `kiss` movement still has it.
+
 ## Documentation, 30 December 2026
 
 No change to the program, the characters, the films, the sound or the settings.

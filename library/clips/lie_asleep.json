@@ -1,0 +1,13 @@
+{
+ "about": "Lying on the back, fast asleep, the tummy going up and down. Put the feet end where the character stands.",
+ "beats": 8,
+ "energy": 0.02,
+ "tags": "asleep bed snore",
+ "based_on": "idle",
+ "keys": [
+  {"beat": 0, "pitch": -1.5708, "blinkL": 1, "blinkR": 1, "smile": 0.55, "open": 0.04, "lx": 0.6, "ly": 0.1, "lz": 0.35, "rx": 0.45, "ry": 0.42, "rz": -0.42, "flx": 0.05, "frx": 0.05, "nz": -0.2, "sq": 0, "hz": 0, "lcurl": 0.4, "rcurl": 0.4},
+  {"beat": 2, "sq": 0.022, "open": 0.14},
+  {"beat": 4, "sq": 0, "open": 0.04, "nz": -0.14},
+  {"beat": 6, "sq": 0.022, "open": 0.14}
+ ]
+}

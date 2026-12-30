@@ -1,0 +1,17 @@
+{
+ "about": "Clap, clap, clap on beats 1, 2, 3 and HEY with both arms and a hop on beat 4.",
+ "beats": 4,
+ "energy": 0.8,
+ "tags": "clap hey dance shout",
+ "based_on": "idle",
+ "keys": [
+  {"beat": 0, "hx": 0.03, "lean": 0.03, "hz": -0.02, "z": 0, "cx": 0.04, "nx": 0.02, "lx": 0.02, "ly": 0.74, "lz": 0.05, "rx": 0.02, "ry": 0.74, "rz": 0.05, "cl": 1, "lcurl": 0.05, "rcurl": 0.05, "lspread": 0, "rspread": 0, "smile": 0.95, "open": 0.25, "browUp": 0.5},
+  {"beat": 0.5, "hx": 0, "lean": 0, "hz": 0, "lx": 0.44, "ly": 0.69, "lz": 0.1, "rx": 0.44, "ry": 0.69, "rz": 0.1, "cl": 0.45, "lcurl": 0.05, "rcurl": 0.05, "lspread": 0, "rspread": 0, "smile": 0.95, "open": 0.25, "browUp": 0.5},
+  {"beat": 1, "hx": -0.03, "lean": -0.03, "hz": -0.02, "lx": 0.02, "ly": 0.74, "lz": 0.05, "rx": 0.02, "ry": 0.74, "rz": 0.05, "cl": 1, "lcurl": 0.05, "rcurl": 0.05, "lspread": 0, "rspread": 0, "smile": 0.95, "open": 0.25, "browUp": 0.5},
+  {"beat": 1.5, "hx": 0, "lean": 0, "hz": 0, "lx": 0.44, "ly": 0.69, "lz": 0.1, "rx": 0.44, "ry": 0.69, "rz": 0.1, "cl": 0.45, "lcurl": 0.05, "rcurl": 0.05, "lspread": 0, "rspread": 0, "smile": 0.95, "open": 0.25, "browUp": 0.5},
+  {"beat": 2, "hx": 0.03, "lean": 0.03, "hz": -0.03, "z": 0, "sq": 0, "lx": 0.02, "ly": 0.74, "lz": 0.05, "rx": 0.02, "ry": 0.74, "rz": 0.05, "cl": 1, "lcurl": 0.05, "rcurl": 0.05, "lspread": 0, "rspread": 0, "smile": 0.95, "open": 0.25, "browUp": 0.5},
+  {"beat": 2.4, "hx": 0, "lean": 0, "hz": -0.07, "sq": -0.05, "z": 0, "cx": 0.12, "lx": 0.4, "ly": 0.6, "lz": 0.05, "rx": 0.4, "ry": 0.6, "rz": 0.05, "cl": 0.4, "lcurl": 0.05, "rcurl": 0.05, "lspread": 0, "rspread": 0, "smile": 0.95, "open": 0.25, "browUp": 0.5},
+  {"beat": 3, "curve": "smooth", "z": 0.13, "hz": 0, "sq": 0.04, "cx": -0.06, "nx": -0.1, "lx": 0.75, "ly": 0.15, "lz": 0.8, "rx": 0.75, "ry": 0.15, "rz": 0.8, "lspread": 0.9, "rspread": 0.9, "lcurl": 0, "rcurl": 0, "smile": 1, "open": 0.75, "browUp": 0.8, "cl": 0},
+  {"beat": 3.45, "curve": "ease_in", "z": 0, "hz": -0.03, "sq": -0.03, "cx": -0.02, "nx": -0.05, "lx": 0.75, "ly": 0.15, "lz": 0.8, "rx": 0.75, "ry": 0.15, "rz": 0.8, "lspread": 0.9, "rspread": 0.9, "lcurl": 0, "rcurl": 0, "smile": 1, "open": 0.75, "browUp": 0.8, "cl": 0}
+ ]
+}

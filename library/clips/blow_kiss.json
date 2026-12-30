@@ -1,0 +1,15 @@
+{
+ "about": "A goodnight kiss from the hand: eyes shut, hand to the lips, then it is blown away with a smile.",
+ "beats": 2,
+ "energy": 0.3,
+ "tags": "kiss love goodnight mwah",
+ "based_on": "idle",
+ "loop": false,
+ "keys": [
+  {"beat": -0.3, "lx": 0.35, "ly": 0.35, "lz": -0.3, "lpalm": 0.3, "lcurl": 0.3, "pucker": 0, "smile": 0.5, "blinkL": 0, "blinkR": 0, "nx": 0},
+  {"beat": 0.45, "lx": 0.02, "ly": 0.55, "lz": 0.36, "lpalm": 0.7, "lcurl": 0.1, "pucker": 0.36, "smile": 0.25, "cheek": 0.5, "blinkL": 1, "blinkR": 1, "nx": 0.06},
+  {"beat": 1.0, "lx": 0.02, "ly": 0.55, "lz": 0.36, "lpalm": 0.7, "lcurl": 0.1, "pucker": 0.36, "smile": 0.25, "cheek": 0.5, "blinkL": 1, "blinkR": 1, "nx": 0.08},
+  {"beat": 1.35, "lx": 0.5, "ly": 0.95, "lz": 0.3, "lpalm": 0.7, "lcurl": 0, "pucker": 0.1, "smile": 0.85, "cheek": 0.4, "blinkL": 0, "blinkR": 0, "nx": -0.03},
+  {"beat": 1.9, "lx": 0.52, "ly": 0.92, "lz": 0.28, "lpalm": 0.7, "lcurl": 0, "pucker": 0, "smile": 0.9, "cheek": 0.4, "blinkL": 0, "blinkR": 0, "nx": 0}
+ ]
+}

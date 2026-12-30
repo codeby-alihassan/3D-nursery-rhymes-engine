@@ -1,0 +1,17 @@
+{
+ "about": "The same step as tip_tip_toe, but loud: stomp, stomp, stomp on beats 1, 2, 3 and HEY with both arms on beat 4.",
+ "beats": 4,
+ "energy": 0.9,
+ "tags": "stomp hey dance shout",
+ "based_on": "idle",
+ "keys": [
+  {"beat": 0, "curve": "ease_in", "hx": 0.05, "lean": 0.06, "flz": 0, "frz": 0, "hz": -0.045, "z": 0, "sq": -0.03, "cx": 0.08, "nx": 0, "lx": 0.42, "ly": 0.45, "lz": -0.2, "rx": 0.42, "ry": 0.45, "rz": -0.2, "lcurl": 0.85, "rcurl": 0.85, "lspread": 0, "rspread": 0, "smile": 0.9, "open": 0.25, "browUp": 0.4, "cl": 0},
+  {"beat": 0.5, "hx": 0.05, "lean": 0.1, "frz": 0.2, "flz": 0, "hz": 0.01, "sq": 0.01, "lz": -0.32, "rz": 0.15},
+  {"beat": 1, "curve": "ease_in", "hx": -0.05, "lean": -0.06, "frz": 0, "flz": 0, "hz": -0.045, "sq": -0.03, "lz": -0.2, "rz": -0.2},
+  {"beat": 1.5, "hx": -0.05, "lean": -0.1, "flz": 0.2, "frz": 0, "hz": 0.01, "sq": 0.01, "lz": 0.15, "rz": -0.32},
+  {"beat": 2, "curve": "ease_in", "hx": 0, "lean": 0, "flz": 0, "frz": 0, "hz": -0.06, "sq": -0.05, "cx": 0.12, "nx": 0.05, "z": 0, "lx": 0.42, "ly": 0.45, "lz": -0.2, "rx": 0.42, "ry": 0.45, "rz": -0.2, "lcurl": 0.85, "rcurl": 0.85, "lspread": 0, "rspread": 0, "smile": 0.9, "open": 0.25, "browUp": 0.4, "cl": 0},
+  {"beat": 2.35, "hz": -0.07, "sq": -0.05, "z": 0, "flx": 0, "frx": 0, "cx": 0.14},
+  {"beat": 3, "curve": "smooth", "z": 0.13, "hz": 0, "sq": 0.04, "flx": 0.06, "frx": 0.06, "flp": 0.3, "frp": 0.3, "cx": -0.06, "nx": -0.1, "lx": 0.75, "ly": 0.15, "lz": 0.8, "rx": 0.75, "ry": 0.15, "rz": 0.8, "lspread": 0.9, "rspread": 0.9, "lcurl": 0, "rcurl": 0, "smile": 1, "open": 0.75, "browUp": 0.8, "cl": 0},
+  {"beat": 3.45, "curve": "ease_in", "z": 0, "hz": -0.03, "sq": -0.03, "flx": 0.03, "frx": 0.03, "flp": 0, "frp": 0, "cx": -0.02, "nx": -0.05, "lx": 0.75, "ly": 0.15, "lz": 0.8, "rx": 0.75, "ry": 0.15, "rz": 0.8, "lspread": 0.9, "rspread": 0.9, "lcurl": 0, "rcurl": 0, "smile": 1, "open": 0.75, "browUp": 0.8, "cl": 0}
+ ]
+}

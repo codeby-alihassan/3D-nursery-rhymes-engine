@@ -11,7 +11,7 @@ Everything is driven by one editable file per film, the *show file*, and one com
 | Production | One command from the song to the checked film; continues after every stop | [PRODUCTION_GUIDE](docs/PRODUCTION_GUIDE.md#one-command) |
 | Planning | Listens to a song, finds beats, sections and words, gives it its own creative direction and one of ten story arcs, writes a full shot list with a hook, corrects staging faults by itself | [PRODUCTION_GUIDE](docs/PRODUCTION_GUIDE.md) |
 | Characters | Fifteen people from toddler to grandparents, new children invented for a song, and eight animals that walk on four legs or dance on two; new ones, new clothes and new hair from a small text file | [CHARACTERS](docs/CHARACTERS.md) |
-| Animation | 70 movements for people and 27 for animals, written on the beat, emotions, lip-sync, walking without sliding feet, group dances | [ANIMATION](docs/ANIMATION.md) |
+| Animation | 80 movements for people and 27 for animals, written on the beat, emotions, lip-sync, walking without sliding feet, group dances | [ANIMATION](docs/ANIMATION.md) |
 | Places, light, camera | Fifteen sets, six seasons, five kinds of weather, eleven lights, eight shot sizes, fourteen camera moves | [PLACES_LIGHT_CAMERA](docs/PLACES_LIGHT_CAMERA.md) |
 | Sound | Song analysis, song editing (length, silence, loudness), voice clean-up and tuning, a built-in singer and band, mixing to YouTube loudness | [AUDIO](docs/AUDIO.md) |
 | Rendering | Resumable, repairs itself, shares the work between processes; prepared for graphics cards and several computers, which are not tested yet | [RENDERING](docs/RENDERING.md) |

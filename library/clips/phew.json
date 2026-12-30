@@ -1,0 +1,14 @@
+{
+ "about": "What a relief: the breath goes out, the back of the hand wipes the forehead, the shoulders drop.",
+ "beats": 4,
+ "energy": 0.25,
+ "tags": "phew relief sigh",
+ "based_on": "idle",
+ "loop": false,
+ "keys": [
+  {"beat": -0.4, "shrugl": 0.8, "shrugr": 0.8, "puff": 0.8, "wide": 0.7, "browUp": 0.9, "rx": 0.42, "ry": 0.3, "rz": -0.3, "rpalm": 0},
+  {"beat": 0.8, "rx": 0.15, "ry": 0.5, "rz": 0.85, "rpalm": 0.6, "rcurl": 0.1, "lx": 0.4, "ly": 0.1, "lz": -0.8, "funnel": 0.7, "open": 0.28, "blinkL": 0.55, "blinkR": 0.55, "browUp": 0.6, "browSad": 0.5, "puff": 0.5, "wide": 0, "ny": 0.15, "shrugl": 0.4, "shrugr": 0.6},
+  {"beat": 1.8, "rx": 0.42, "ry": 0.45, "rz": 0.7, "rpalm": 0.6, "rcurl": 0.1, "funnel": 0.5, "open": 0.18, "blinkL": 0.7, "blinkR": 0.7, "puff": 0, "ny": 0.02, "cx": 0.08, "hz": -0.02, "shrugl": -0.1, "shrugr": 0},
+  {"beat": 3.0, "rx": 0.45, "ry": 0.12, "rz": -0.8, "rpalm": 0, "funnel": 0, "open": 0.1, "smile": 0.9, "blinkL": 0.1, "blinkR": 0.1, "browSad": 0, "browUp": 0.3, "cx": 0.02, "hz": 0, "shrugl": 0, "shrugr": 0, "ny": 0}
+ ]
+}

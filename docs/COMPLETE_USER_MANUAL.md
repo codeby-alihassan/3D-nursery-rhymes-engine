@@ -520,7 +520,7 @@ A kite does not exist in the library, so in this film it is only an idea in the 
 
 ### 8.11 Body animation and movement
 
-- **Files:** in `studio/animation/`: `clips.py` (70 movements), `performance.py` (joins movements, paths, looks), `ease.py`, `group.py` (dancing together), `bake.py` (writes it into the skeleton, swings hair and skirts)
+- **Files:** in `studio/animation/`: `clips.py` (80 movements), `performance.py` (joins movements, paths, looks), `ease.py`, `group.py` (dancing together), `bake.py` (writes it into the skeleton, swings hair and skirts)
 - **Does:** plays movements on the beat, with soft changes between them and feet that stay on the ground.
 - **Receives:** clip names with beats from the show file.
 - **Produces:** the movement of every bone in every frame.

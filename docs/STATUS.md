@@ -5,7 +5,7 @@ Honest state of version 1.2.0. "Finished" means that rendered results were looke
 | Part | State | Seen working | Not seen yet |
 |---|---|---|---|
 | Characters, clothes, hair, faces | finished | rendered, looked at, automatic tests | in films by other people's songs; the owner has not approved the new Mimi and Leo |
-| 70 movements, emotions, lip-sync | finished | many of them in one complete and two partly rendered example films, automatic tests | the corrections of elbows, twirls, arrivals and steps made last: measured with numbers, not looked at in pictures |
+| 80 movements, emotions, lip-sync | finished; the ten of December 2026 only measured and seen in still pictures, not yet in motion | many of them in one complete and two partly rendered example films, automatic tests | the corrections of elbows, twirls, arrivals and steps made last: measured with numbers, not looked at in pictures |
 | Places, light, weather, cameras | finished | rendered, looked at, automatic tests | |
 | 16 stagings (who stands where) | finished | one picture of each was looked at | corrections made after that; a complete film with them |
 | Song analysis and word recognition | finished | several songs, measured against known times | languages other than English |
