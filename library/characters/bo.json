@@ -1,0 +1,66 @@
+{
+ "about": "Sleepy toddler in a bear sleepsuit.",
+ "name": "Bo",
+ "based_on": "leo",
+ "skin": "#f3c39c",
+ "blush": "#ff8a70",
+ "blush_amount": 0.42,
+ "freckles": [],
+ "eye": {
+  "iris": "#3d2a1a",
+  "iris2": "#a87440"
+ },
+ "brow": {
+  "color": "#6b452a",
+  "th": 0.0095
+ },
+ "lash": {
+  "color": "#4a2c18"
+ },
+ "body_mix": {
+  "body/female-baby": 0.85,
+  "body/male-child": 0.15
+ },
+ "body": {
+  "height": 1.14,
+  "torso": [
+   0.9,
+   1.34
+  ],
+  "arm": [
+   0.88,
+   2.0
+  ],
+  "leg": [
+   0.8,
+   1.9
+  ],
+  "hand": [
+   1.2,
+   1.7
+  ],
+  "foot": [
+   1.05,
+   1.25
+  ]
+ },
+ "hair": {
+  "style": "fringe",
+  "color": "#7a4d2a",
+  "tip": "#c8925a",
+  "cap": "#5e3a1f"
+ },
+ "wear": [
+  {
+   "item": "animal_hood",
+   "color": "#b9824f",
+   "inner": "#f6d9b0",
+   "animal": "bear"
+  }
+ ],
+ "outfit": {
+  "style": "sleepsuit",
+  "top": "#b9824f",
+  "trim": "#f6d9b0"
+ }
+}

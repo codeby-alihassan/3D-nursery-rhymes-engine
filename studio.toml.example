@@ -1,0 +1,16 @@
+# Copy to studio.toml and change what you need. Environment variables win over this file.
+[render]
+width = 1920
+height = 1080
+fps = 30
+preset = "final"     # preview, draft, final, premium
+workers = 0          # 0 = choose for this computer
+threads = 0
+
+[paths]
+output = "output"    # rendered frames and finished films (or STUDIO_OUTPUT)
+cache = ""           # voices and other downloads (or STUDIO_CACHE)
+
+[export]
+lufs = -14.0         # loudness YouTube plays at
+true_peak = -1.0

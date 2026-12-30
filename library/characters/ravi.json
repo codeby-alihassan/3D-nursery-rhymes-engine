@@ -1,0 +1,39 @@
+{
+ "about": "Small joker with a round head of curls and a striped shirt.",
+ "name": "Ravi",
+ "based_on": "leo",
+ "skin": "#b87a4c",
+ "blush": "#d2583f",
+ "lips": "#b9544a",
+ "freckles": [],
+ "eye": {
+  "iris": "#3b2414",
+  "iris2": "#8a5226"
+ },
+ "brow": {
+  "color": "#17100d"
+ },
+ "lash": {
+  "color": "#120c0a"
+ },
+ "body": {
+  "height": 1.34
+ },
+ "hair": {
+  "style": "curls",
+  "color": "#2a1a12",
+  "tip": "#6a4630",
+  "cap": "#1c120c"
+ },
+ "outfit": {
+  "style": "tee",
+  "top": "#17a697",
+  "stripes": "#ffffff",
+  "trim": "#ffd23f",
+  "bottom": "#e8563c",
+  "denim": false,
+  "motif": null,
+  "shoe": "#ffd23f",
+  "shoe_trim": "#2f6fe0"
+ }
+}

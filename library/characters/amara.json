@@ -1,0 +1,61 @@
+{
+ "about": "Teacher: high bun, glasses, sunny yellow cardigan.",
+ "name": "Amara",
+ "based_on": "joe",
+ "body_mix": {
+  "body/female-young": 0.72,
+  "body/female-child": 0.28
+ },
+ "skin": "#7a4a2e",
+ "blush": "#b84c3c",
+ "lips": "#a8443c",
+ "lip_amount": 0.7,
+ "eye": {
+  "iris": "#2c180d",
+  "iris2": "#7a4a22"
+ },
+ "lash": {
+  "color": "#0d0706",
+  "len": 0.02,
+  "wing": 0.42
+ },
+ "brow": {
+  "color": "#140d0b",
+  "th": 0.0088,
+  "arch": 0.055
+ },
+ "body": {
+  "height": 1.88,
+  "torso": [
+   0.92,
+   1.1
+  ]
+ },
+ "face": {
+  "nose_button": 0.086,
+  "mouth_w": 0.21
+ },
+ "hair": {
+  "style": "bun",
+  "color": "#17110f",
+  "tip": "#4a372e",
+  "cap": "#100b0a",
+  "tie": "#ff6f91",
+  "fringe": false,
+  "size": 0.115
+ },
+ "wear": [
+  {
+   "item": "glasses",
+   "color": "#2f6fe0"
+  }
+ ],
+ "outfit": {
+  "style": "cardigan",
+  "top": "#ffc83d",
+  "under": "#ffffff",
+  "bottom": "#7a3f8f",
+  "trim": "#ffffff",
+  "shoe": "#e2562c"
+ }
+}

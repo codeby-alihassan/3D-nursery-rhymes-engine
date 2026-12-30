@@ -1,0 +1,33 @@
+{
+ "about": "Calm, curious boy with straight black hair and an orange hoodie.",
+ "name": "Kai",
+ "based_on": "leo",
+ "skin": "#efbd92",
+ "blush": "#ef7a5e",
+ "blush_amount": 0.3,
+ "freckles": [],
+ "eye": {
+  "iris": "#3a2412",
+  "iris2": "#9a6428"
+ },
+ "brow": {
+  "color": "#1d1512",
+  "th": 0.0115
+ },
+ "lash": {
+  "color": "#1a100c"
+ },
+ "hair": {
+  "style": "bowl",
+  "color": "#1c1614",
+  "tip": "#4c3f3a",
+  "cap": "#15100e"
+ },
+ "outfit": {
+  "style": "hoodie",
+  "top": "#ff9a2e",
+  "bottom": "#3a5fa8",
+  "lining": "#fff1d6",
+  "shoe": "#2ea44f"
+ }
+}

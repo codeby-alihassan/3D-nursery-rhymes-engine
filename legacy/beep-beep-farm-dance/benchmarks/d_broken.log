@@ -1,0 +1,2 @@
+BROKEN depth mm: median 0 max 28 frames >10mm 11 >20mm 8 >40mm 0 s/frame 0.027
+BROKEN [(211, 26, 'leoL'), (235, 20, 'leoL'), (238, 15, 'leoL'), (262, 24, 'mimiL'), (265, 13, 'mimiR'), (271, 8, 'mimiL'), (274, 24, 'mimiL'), (277, 25, 'mimiL'), (280, 27, 'mimiR'), (283, 28, 'mimiR'), (301, 24, 'mimiL'), (473, 25, 'mimiR')]

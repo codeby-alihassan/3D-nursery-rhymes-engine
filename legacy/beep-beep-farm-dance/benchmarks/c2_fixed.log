@@ -1,0 +1,2 @@
+FIXED frames 73 flagged 49 check s/frame 0.071 pose s/frame 0.075 parts [('SteerM', 97), ('BusShell', 27)]
+FIXED body-hit frames 17 of 73 [211, 223, 235, 238, 247, 250, 262, 265, 271, 274, 277, 280, 283, 289, 301, 394, 473] who {'leo': 13, 'mimi': 14} wheel frames 49

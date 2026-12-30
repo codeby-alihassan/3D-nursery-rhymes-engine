@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+output/
+reels/
+# made again from the original song by "produce"
+shows/*/audio/song.flac
+shows/*/audio/guide.flac
+studio.toml
+*.zip
+*.blend1
+.DS_Store
+# not published until the rights to this recording are settled
+legacy/beep-beep-farm-dance/audio/*.mp3

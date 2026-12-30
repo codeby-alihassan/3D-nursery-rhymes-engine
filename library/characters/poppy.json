@@ -1,0 +1,75 @@
+{
+ "about": "Adventurous girl with ginger plaits, freckles and a yellow raincoat.",
+ "name": "Poppy",
+ "based_on": "mimi",
+ "skin": "#ffd0ae",
+ "blush": "#ff7f6b",
+ "lips": "#dd7468",
+ "eye": {
+  "iris": "#1b5b86",
+  "iris2": "#7cc6ee"
+ },
+ "brow": {
+  "color": "#a8511e"
+ },
+ "lash": {
+  "color": "#4a1c0a"
+ },
+ "freckles": [
+  [
+   0.46,
+   -0.385
+  ],
+  [
+   0.56,
+   -0.36
+  ],
+  [
+   0.66,
+   -0.375
+  ],
+  [
+   0.51,
+   -0.44
+  ],
+  [
+   0.62,
+   -0.445
+  ],
+  [
+   -0.46,
+   -0.385
+  ],
+  [
+   -0.56,
+   -0.36
+  ],
+  [
+   -0.66,
+   -0.375
+  ],
+  [
+   -0.51,
+   -0.44
+  ],
+  [
+   -0.62,
+   -0.445
+  ]
+ ],
+ "hair": {
+  "style": "braids",
+  "color": "#b5521a",
+  "tip": "#f0a050",
+  "cap": "#8f3d12",
+  "ties": "#2f8fe0",
+  "fringe": true
+ },
+ "outfit": {
+  "style": "raincoat",
+  "top": "#ffc21f",
+  "trim": "#ffe07a",
+  "boot": "#e2342c",
+  "under": "#3a6fd0"
+ }
+}

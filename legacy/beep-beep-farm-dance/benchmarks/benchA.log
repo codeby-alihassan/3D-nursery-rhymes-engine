@@ -1,0 +1,19 @@
+BUILD 10.1
+FIXED 250 pose 0.016 sync+bvh+tiny 0.16
+T 250 spp1 nodenoise 2.09
+T 250 spp2 nodenoise 3.76
+T 250 spp 2 denoise 4.54
+T 250 spp 4 denoise 7.08
+T 250 spp 8 denoise 13.45
+T 250 spp 16 denoise 27.58
+T 250 spp 32 denoise 60.75
+T 250 spp 128 denoise 241.58
+OBJ 250 702 polys 1425255
+FIXED 2263 pose 0.031 sync+bvh+tiny 0.25
+T 2263 spp1 nodenoise 2.59
+T 2263 spp2 nodenoise 4.5
+T 2263 spp 2 denoise 5.18
+T 2263 spp 4 denoise 8.49
+T 2263 spp 8 denoise 16.69
+T 2263 spp 16 denoise 34.57
+T 2263 spp 32 denoise 60.73

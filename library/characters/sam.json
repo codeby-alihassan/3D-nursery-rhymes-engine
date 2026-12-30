@@ -1,0 +1,38 @@
+{
+ "about": "Dad: short tousled brown hair, friendly stubble-free face, sky-blue hoodie.",
+ "name": "Sam",
+ "based_on": "joe",
+ "skin": "#d79a6c",
+ "blush": "#e06f58",
+ "blush_amount": 0.34,
+ "lips": "#b9604e",
+ "eye": {
+  "iris": "#4a2c14",
+  "iris2": "#b0783c"
+ },
+ "brow": {
+  "color": "#2c1a10",
+  "th": 0.0125
+ },
+ "lash": {
+  "color": "#20120a"
+ },
+ "body": {
+  "height": 1.95
+ },
+ "hair": {
+  "style": "side_part",
+  "color": "#3a2314",
+  "tip": "#7a4e2c",
+  "cap": "#2a190e"
+ },
+ "outfit": {
+  "style": "hoodie",
+  "top": "#58b6e8",
+  "bottom": "#3d4a63",
+  "lining": "#fff1d6",
+  "shoe": "#ffffff",
+  "shoe_trim": "#58b6e8",
+  "denim": true
+ }
+}

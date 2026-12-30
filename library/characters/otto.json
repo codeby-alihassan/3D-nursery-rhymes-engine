@@ -1,0 +1,52 @@
+{
+ "about": "Grandfather: white hair wreath, big soft moustache, round glasses, green cardigan.",
+ "name": "Otto",
+ "based_on": "joe",
+ "skin": "#f0bd98",
+ "blush": "#ec7a66",
+ "blush_amount": 0.4,
+ "eye": {
+  "iris": "#2b5f86",
+  "iris2": "#86bfe6"
+ },
+ "brow": {
+  "color": "#e8e4de",
+  "th": 0.0165
+ },
+ "lash": {
+  "color": "#8a7466"
+ },
+ "body": {
+  "height": 1.82,
+  "torso": [
+   1.0,
+   1.26
+  ]
+ },
+ "face": {
+  "nose_button": 0.112
+ },
+ "hair": {
+  "style": "thinning",
+  "color": "#e6e2dc",
+  "tip": "#ffffff"
+ },
+ "wear": [
+  {
+   "item": "moustache",
+   "color": "#e9e5df",
+   "tip": "#ffffff"
+  },
+  {
+   "item": "glasses",
+   "color": "#8a5a34"
+  }
+ ],
+ "outfit": {
+  "style": "cardigan",
+  "top": "#4f9d69",
+  "under": "#fff6e0",
+  "bottom": "#6b5138",
+  "trim": "#dff0d0"
+ }
+}

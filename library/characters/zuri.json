@@ -1,0 +1,38 @@
+{
+ "about": "Bright, bouncy friend with two curly puffs and a dotted teal dress.",
+ "name": "Zuri",
+ "based_on": "mimi",
+ "skin": "#8a5434",
+ "blush": "#c9503f",
+ "lips": "#b5483f",
+ "eye": {
+  "iris": "#3a2010",
+  "iris2": "#8a5626"
+ },
+ "brow": {
+  "color": "#140d0b",
+  "arch": 0.052
+ },
+ "lash": {
+  "color": "#0d0706"
+ },
+ "face": {
+  "nose_button": 0.095
+ },
+ "hair": {
+  "style": "puffs",
+  "color": "#1a1211",
+  "tip": "#4a342c",
+  "cap": "#120c0b",
+  "ties": "#ffb52e"
+ },
+ "outfit": {
+  "style": "dress",
+  "top": "#12b5a6",
+  "motif": "dots",
+  "second": "#ffffff",
+  "sash": "#ffb52e",
+  "shoe": "#ff7a4d",
+  "shoe_trim": "#ffffff"
+ }
+}

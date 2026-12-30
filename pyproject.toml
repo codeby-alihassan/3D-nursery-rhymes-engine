@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=70,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "animation-studio"
+version = "1.2.0"
+description = "A reusable 3D animation production studio for children's music videos, driven from Python and Blender."
+requires-python = "==3.13.*"
+readme = "README.md"
+dependencies = [
+  "bpy==5.3.1",
+  "numpy==2.6.0",
+  "scipy==1.18.1",
+  "pillow==13.0.0",
+  "scikit-image==0.26.0",
+  "soundfile==0.14.0",
+  "pyloudnorm==0.2.0",
+]
+
+[project.optional-dependencies]
+# singing and speaking voices, pitch work, word recognition
+voice = [
+  "pyworld==0.3.5",
+  "setuptools<81",
+  "onnxruntime==1.32.0",
+  "phonemizer==3.6.0",
+  "espeakng-loader==0.2.4",
+  "faster-whisper==1.2.1",
+]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+studio = "studio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["studio*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --no-header -p no:cacheprovider"
+filterwarnings = ["ignore"]
+markers = ["slow: renders real pictures, takes minutes", "voice: needs the downloaded voice model"]

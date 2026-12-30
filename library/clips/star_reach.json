@@ -1,0 +1,13 @@
+{
+ "about": "Example of a movement made without programming: both arms swing up into a star on beat 1 and 3.",
+ "beats": 4,
+ "energy": 0.7,
+ "tags": "star reach sky up",
+ "based_on": "groove",
+ "keys": [
+  {"beat": 0, "lx": 0.35, "ly": 0.35, "lz": -0.75, "rx": 0.35, "ry": 0.35, "rz": -0.75, "smile": 0.6},
+  {"beat": 1, "curve": "back", "lx": 0.62, "ly": 0.12, "lz": 0.72, "rx": 0.62, "ry": 0.12, "rz": 0.72, "smile": 1.0},
+  {"beat": 2, "lx": 0.35, "ly": 0.35, "lz": -0.75, "rx": 0.35, "ry": 0.35, "rz": -0.75, "smile": 0.7},
+  {"beat": 3, "curve": "back", "lx": 0.74, "ly": 0.12, "lz": 0.58, "rx": 0.74, "ry": 0.12, "rz": 0.58, "smile": 1.0}
+ ]
+}

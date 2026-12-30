@@ -1,0 +1,57 @@
+{
+ "about": "Mum: warm smile, wavy hair to the shoulders, coral cardigan.",
+ "name": "Rosa",
+ "based_on": "joe",
+ "body_mix": {
+  "body/female-young": 0.72,
+  "body/female-child": 0.28
+ },
+ "skin": "#e0a274",
+ "blush": "#e8695a",
+ "lips": "#c9524f",
+ "lip_amount": 0.7,
+ "eye": {
+  "iris": "#4a2812",
+  "iris2": "#b0753a"
+ },
+ "lash": {
+  "color": "#24130c",
+  "len": 0.02,
+  "wing": 0.42
+ },
+ "brow": {
+  "color": "#4a2a18",
+  "th": 0.0088,
+  "arch": 0.055
+ },
+ "body": {
+  "height": 1.86,
+  "torso": [
+   0.92,
+   1.08
+  ]
+ },
+ "face": {
+  "nose_button": 0.08,
+  "mouth_w": 0.205
+ },
+ "hair": {
+  "style": "bob",
+  "color": "#4f2b18",
+  "tip": "#a8683a",
+  "cap": "#3a1f11",
+  "length": -0.6,
+  "wave": 0.02,
+  "back": 0.1,
+  "part": 0.35,
+  "fringe": false,
+  "line": "high"
+ },
+ "outfit": {
+  "style": "cardigan",
+  "top": "#ff8f7a",
+  "under": "#ffffff",
+  "bottom": "#3b5b7a",
+  "trim": "#fff1d6"
+ }
+}

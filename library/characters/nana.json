@@ -1,0 +1,62 @@
+{
+ "about": "Grandmother: silver bun, pearl-white glasses, lilac cardigan and apron.",
+ "name": "Nana",
+ "based_on": "joe",
+ "body_mix": {
+  "body/female-young": 0.72,
+  "body/female-child": 0.28
+ },
+ "skin": "#f2c3a0",
+ "blush": "#f07a70",
+ "blush_amount": 0.42,
+ "lips": "#cc6560",
+ "lip_amount": 0.65,
+ "eye": {
+  "iris": "#4a3a78",
+  "iris2": "#a99ae0"
+ },
+ "lash": {
+  "color": "#6a5a58",
+  "len": 0.014,
+  "wing": 0.3
+ },
+ "brow": {
+  "color": "#cfc8c4",
+  "th": 0.0095,
+  "arch": 0.05
+ },
+ "body": {
+  "height": 1.7,
+  "torso": [
+   1.0,
+   1.24
+  ]
+ },
+ "face": {
+  "nose_button": 0.09,
+  "mouth_w": 0.205
+ },
+ "hair": {
+  "style": "bun",
+  "color": "#c9c3c0",
+  "tip": "#ffffff",
+  "cap": "#b8b0ac",
+  "tie": "#b79bff",
+  "fringe": false,
+  "size": 0.105
+ },
+ "wear": [
+  {
+   "item": "glasses",
+   "color": "#c77dba"
+  }
+ ],
+ "outfit": {
+  "style": "cardigan",
+  "top": "#c4a3ef",
+  "under": "#ffffff",
+  "bottom": "#5a4a8a",
+  "trim": "#ffffff",
+  "apron": "#fff6e0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "about": "Bedtime girl in starry pyjamas, hair up in a bun.",
+ "name": "Lila",
+ "based_on": "mimi",
+ "skin": "#c98a5c",
+ "blush": "#dc6650",
+ "eye": {
+  "iris": "#1f4d3a",
+  "iris2": "#6fbf8f"
+ },
+ "brow": {
+  "color": "#3a2316"
+ },
+ "lash": {
+  "color": "#20120c"
+ },
+ "hair": {
+  "style": "bun",
+  "color": "#4a2c1a",
+  "tip": "#a06a3c",
+  "cap": "#371f12",
+  "tie": "#8fb8ff"
+ },
+ "outfit": {
+  "style": "pyjamas",
+  "top": "#7ba6f7",
+  "trim": "#ffffff",
+  "motif": "stars",
+  "second": "#fff3b0"
+ }
+}

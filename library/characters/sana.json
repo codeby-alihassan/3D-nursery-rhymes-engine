@@ -1,0 +1,48 @@
+{
+ "about": "Thoughtful bookworm with a dark bob, a flower clip and round glasses.",
+ "name": "Sana",
+ "based_on": "mimi",
+ "skin": "#e3a473",
+ "blush": "#ea6c58",
+ "eye": {
+  "iris": "#2f1a10",
+  "iris2": "#8d5a2c"
+ },
+ "brow": {
+  "color": "#1a1110"
+ },
+ "lash": {
+  "color": "#120b0a"
+ },
+ "body": {
+  "height": 1.5
+ },
+ "hair": {
+  "style": "bob",
+  "color": "#221513",
+  "tip": "#5b3a30",
+  "cap": "#170e0c"
+ },
+ "wear": [
+  {
+   "item": "clip",
+   "color": "#ffffff",
+   "shape": "flower"
+  },
+  {
+   "item": "glasses",
+   "color": "#d6336c"
+  }
+ ],
+ "outfit": {
+  "style": "tee",
+  "top": "#b79bff",
+  "trim": "#ffffff",
+  "bottom": "#4a55b8",
+  "bottoms": "trousers",
+  "motif": "heart",
+  "motif_col": "#ff5a8a",
+  "shoe": "#ffffff",
+  "shoe_trim": "#ff5a8a"
+ }
+}
