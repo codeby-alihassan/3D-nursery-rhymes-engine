@@ -1,5 +1,13 @@
 # Changes
 
+## Two of the new movements repaired, 30 December 2026
+
+No change to the program, the characters, the approved originals or older films.
+
+- `sneeze`: the hands move to the mouth in half a beat instead of a quarter. Measured: 1.7 m/s instead of 4.1 m/s, largest jump between two pictures 3 cm instead of 17 cm.
+- `stomp_hey`: the arms swing through after every stomp instead of stopping dead.
+- All ten new movements have now been seen in moving previews (480 x 270, 10 pictures a second), not only in still pictures.
+
 ## Ten new movements, December 2026
 
 No change to the program, the characters, the approved originals or older films.
